@@ -240,6 +240,28 @@
     </collision>
   </link>
 
+  <!-- CAMERA LINK -->
+  <link name="camera">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.1"/>
+      <inertia ixx="1e-06" ixy="0" ixz="0" iyy="1e-06" iyz="0" izz="1e-06"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.02 0.05 0.02"/>
+      </geometry>
+      <material name="grey"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.02 0.05 0.02"/>
+      </geometry>
+    </collision>
+  </link>
+
   <!-- JOINTS -->
   <!-- World to base fixed joint -->
   <joint name="world_to_base" type="fixed">
@@ -286,6 +308,13 @@
     <child link="flange"/>
     <axis xyz="0 0 1"/>
     <limit effort="10" velocity="10" lower="-3.14159" upper="3.14159"/>
+  </joint>
+
+  <!-- CAMERA JOINT -->
+  <joint name="flange_to_camera" type="fixed">
+    <parent link="flange"/>
+    <child link="camera"/>
+    <origin xyz="-0.1 0 0.05" rpy="0 0 0"/>
   </joint>
 
 </robot>
