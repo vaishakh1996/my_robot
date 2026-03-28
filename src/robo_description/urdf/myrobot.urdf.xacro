@@ -15,16 +15,21 @@
     <color rgba="0.32549 0.529412 0.752941 1"/>
   </material>
 
+  <!-- DEFAULT INERTIA MACRO -->
+  <xacro:macro name="default_inertial" params="mass">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="${mass}"/>
+      <inertia ixx="1.0" ixy="0" ixz="0" iyy="1.0" iyz="0" izz="1.0"/>
+    </inertial>
+  </xacro:macro>
+
   <!-- WORLD FRAME -->
   <link name="world"/>
 
   <!-- BASE LINK -->
   <link name="base">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
-      <mass value="1e-09"/>
-      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
-    </inertial>
+    <xacro:default_inertial mass="1.0"/>
     <!-- Part base -->
     <visual>
       <origin xyz="0 -0.0605 0.03" rpy="3.14159 0.0135592 -3.14159"/>
@@ -57,11 +62,7 @@
 
   <!-- SHOULDER LINK -->
   <link name="shoulder">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
-      <mass value="1e-09"/>
-      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
-    </inertial>
+    <xacro:default_inertial mass="0.5"/>
     <!-- Part elac217_b -->
     <visual>
       <origin xyz="0 -0.032 -0.056125" rpy="1.5708 1.5708 0"/>
@@ -131,11 +132,7 @@
 
   <!-- ELAC217_B LINK -->
   <link name="elac217_b">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
-      <mass value="1e-09"/>
-      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
-    </inertial>
+    <xacro:default_inertial mass="0.3"/>
     <!-- Part forearm -->
     <visual>
       <origin xyz="0.13 0 -0.0125" rpy="1.5708 -0 0"/>
@@ -182,11 +179,7 @@
 
   <!-- WRIST LINK -->
   <link name="wrist">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
-      <mass value="1e-09"/>
-      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
-    </inertial>
+    <xacro:default_inertial mass="0.2"/>
     <!-- Part wrist -->
     <visual>
       <origin xyz="0.13 0 -0" rpy="-1.5708 -0 0"/>
@@ -219,11 +212,7 @@
 
   <!-- FLANGE LINK -->
   <link name="flange">
-    <inertial>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
-      <mass value="1e-09"/>
-      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09"/>
-    </inertial>
+    <xacro:default_inertial mass="0.1"/>
     <!-- Part flange -->
     <visual>
       <origin xyz="0 -0.03 -0.065125" rpy="-1.5708 -0 0"/>
