@@ -1,0 +1,4 @@
+# Build, install  and log directories
+build/
+log/
+install/
