@@ -1,0 +1,6 @@
+initial_positions:
+  rotbase: 0.0
+  shoulder_joint: 0.0
+  elbow: 0.0
+  wrist_pitch: 0.0
+  wrist_roll: 0.0

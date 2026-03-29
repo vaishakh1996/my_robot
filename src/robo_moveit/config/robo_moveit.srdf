@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="myrobot">
+      <!-- GROUPS -->
+  <group name="arm_group">
+    <joint name="rotbase" />
+    <joint name="shoulder_joint" />
+    <joint name="elbow" />
+    <joint name="wrist_pitch" />
+    <joint name="wrist_roll" />
+  </group>
+
+  <group name="end_effector">
+    <link name="flange" />
+  </group>
+
+    <!-- VIRTUAL JOINTS -->
+  <virtual_joint name="world_to_base" type="fixed" parent_frame="world" child_link="base" />
+
+    <!-- PASSIVE JOINTS -->
+  <passive_joint name="world_to_base" />
+
+    <!-- DISABLE COLLISION CHECKS -->
+  <disable_collisions link1="base" link2="shoulder" reason="Adjacent" />
+  <disable_collisions link1="shoulder" link2="arm1" reason="Adjacent" />
+  <disable_collisions link1="arm1" link2="elac217_b" reason="Adjacent" />
+  <disable_collisions link1="elac217_b" link2="wrist" reason="Adjacent" />
+  <disable_collisions link1="wrist" link2="flange" reason="Adjacent" />
+
+</robot>
