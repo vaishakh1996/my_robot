@@ -1,0 +1,12 @@
+digraph G {
+"arm1" -> "elac217_b"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1774770172.157251\nOldest transform: 1774770167.157196\n"];
+"shoulder" -> "arm1"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1774770172.157251\nOldest transform: 1774770167.157196\n"];
+"base" -> "shoulder"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1774770172.157251\nOldest transform: 1774770167.157196\n"];
+"world" -> "base"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"elac217_b" -> "wrist"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1774770172.157251\nOldest transform: 1774770167.157196\n"];
+"wrist" -> "flange"[label=" Broadcaster: default_authority\nAverage rate: 10.2\nBuffer length: 5.0\nMost recent transform: 1774770172.157251\nOldest transform: 1774770167.157196\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1774770172.1622791"[ shape=plaintext ] ;
+}->"world";
+}
