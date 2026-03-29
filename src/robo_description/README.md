@@ -30,3 +30,10 @@ Physics → step size → change 0.001 to 0.01
 - meshes/     STL mesh files for all robot links
 - launch/     launch files for RViz and Gazebo
 
+## Environment Setup
+
+Add these to ~/.bashrc before launching:
+```bash
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export GZ_SIM_SYSTEM_PLUGIN_PATH=/opt/ros/jazzy/lib
+```

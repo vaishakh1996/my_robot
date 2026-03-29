@@ -67,6 +67,20 @@ def generate_launch_description():
         ]
     )
 
+    joint_state_broadcaster_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        arguments=['joint_state_broadcaster'],
+    )
+
+    arm_controller_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        arguments=['arm_controller'],
+    )
+
+
+
     return LaunchDescription([
         model_arg,
         gazebo_resource_path,
@@ -74,6 +88,8 @@ def generate_launch_description():
         gazebo,
         spawn_entity,
         bridge,
+        joint_state_broadcaster_spawner,
+        arm_controller_spawner,
     ])
 
 
