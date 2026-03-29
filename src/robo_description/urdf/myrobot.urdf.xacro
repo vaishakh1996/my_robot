@@ -277,4 +277,7 @@
     <limit effort="10" velocity="10" lower="-3.14159" upper="3.14159"/>
   </joint>
 
+  <xacro:include filename="$(find robo_description)/urdf/myrobot.gazebo.xacro"/>
+  <xacro:include filename="$(find robo_description)/urdf/myrobot.ros2_control.xacro"/>
+
 </robot>
