@@ -23,6 +23,6 @@ setup(
         ],
     },
     entry_points={
-        'console_scripts': ['simple_service_server = robo_examples.simple_service_server:main','simple_service_client = robo_examples.simple_service_client:main','simple_action_server = robo_examples.simple_action_server:main',],
+        'console_scripts': ['simple_service_server = robo_examples.simple_service_server:main','simple_service_client = robo_examples.simple_service_client:main','simple_action_server = robo_examples.simple_action_server:main','simple_action_client = robo_examples.simple_action_client:main',],
     },
 )
