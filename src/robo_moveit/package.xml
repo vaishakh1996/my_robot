@@ -14,6 +14,9 @@
   <depend>moveit_plugins</depend>
   <depend>moveit_simple_controller_manager</depend>
   <depend>robo_description</depend>
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>moveit_configs_utils</exec_depend>
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
