@@ -4,4 +4,4 @@ log/
 install/
 .vscode/
 *.gv
-*.pdf
+*.pdf.vscode/
